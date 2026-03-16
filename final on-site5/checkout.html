@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>checkout</title>
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+            integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+            crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="./CSS/bootstrap.min.css" />
+        <link rel="stylesheet" href="./CSS/style.css" />
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+            rel="stylesheet" />
+    </head>
+    <body>
+        <nav class="navbar navbar-expand-sm navbar-light">
+            <div class="container">
+                <a class="navbar-brand text-light" href="#">FURNI</a>
+                <button class="navbar-toggler d-lg-none" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsibleNavId"
+                    aria-controls="collapsibleNavId"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="collapsibleNavId">
+                    <ul class="navbar-nav ms-auto mt-2 mt-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link text-white active"
+                                href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="shop.html"
+                                id="card-link">Shop</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link"
+                                href="services.html">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="blog.html">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact
+                                Us</a>
+                        </li>
+                    </ul>
+                    <ul class="navbar-nav ms-5">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><img
+                                    src="./images/user.svg"
+                                    alt="User" /></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="cart.html"><img
+                                    src="./images/cart.svg"
+                                    alt="Cart" /></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <section class="hero" id="hero">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-5" data-aos="fade-right">
+                        <h1 class="title text-capitalize  text-light">Check out</h1>
+                            
+                        <p class="mt-3">
+                            Donec vitae odio quis nisl dapibus malesuada. Nullam
+                            ac aliquet
+                            velit. Aliquam vulputate velit imperdiet dolor
+                            tempor tristique.
+                        </p>
+                        <a href="shop.html"
+                            class="btn mt-3 text-capitalize">Shop Now</a>
+                        <button
+                            class="btn mt-3 text-capitalize">Explore</button>
+                    </div>
+                    <div class="col-md-7 image" data-aos="fade-left">
+                        <img src="./images/couch.png" width="750px"
+                            alt="couch" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="checkout">
+            <div class="container">
+                <div class="row">
+                    <div class="d-flex p-3 mb-4 border p-4 text-muted"
+                        style="font-size: 14px;"  data-aos="fade-down">
+                        Returning customer? <a href="#"
+                            class="text-dark ms-1">Click
+                            here</a> &nbsp;to login
+                    </div>
+                </div>
+
+                <div class="row g-5">
+                    <div class="col-lg-7">
+                        <h2 class="h3 mb-4 fw-normal">Billing
+                            Details</h2>
+                        <div
+                            class="p-4 border rounded-4 bg-white shadow-sm"  data-aos="fade-right">
+                            <div class="row g-3">
+                                <div class="col-12">
+                                    <label
+                                        class="form-label fs-6 ">Country
+                                        <span
+                                            class="text-danger">*</span></label>
+                                    <select
+                                        class="form-select custom-input">
+                                        <option>Selecta country</option>
+                                        <option>Egypt</option>
+                                        <option>saudia arabia</option>
+                                        <option>qatar</option>
+                                        <option>libya</option>
+                                        <option>lebonon</option>
+                                        <option>iraq</option>
+                                    </select>
+
+                                </div>
+                                <div class="col-md-6">
+                                    <label
+                                        class="form-label fs-6 ">First
+                                        Name <span
+                                            class="text-danger">*</span></label>
+                                    <input type="text"
+                                        class="form-control custom-input">
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label
+                                        class="form-label fs-6 ">Last
+                                        Name <span
+                                            class="text-danger">*</span></label>
+
+                                    <input type="text"
+                                        class="form-control custom-input">
+                                </div>
+
+                                <div class="col-12">
+                                    <label
+                                        class="form-label fs-6 ">Address<span
+                                            class="text-danger">*</span></label>
+                                    <input type="text"
+                                        class="form-control custom-input mb-2"
+                                        placeholder="Street address">
+
+                                    <input type="text"
+                                        class="form-control custom-input"
+                                        placeholder="Apartment, suite, unit etc. (optional)">
+                                </div>
+                                <div class="col-md-6">
+                                    <label
+                                        class="form-label fs-6 ">State
+                                        / Country <span
+                                            class="text-danger">*</span></label>
+                                    <input type="email"
+                                        class="form-control custom-input">
+                                </div>
+                                <div class="col-md-6">
+                                    <label
+                                        class="form-label fs-6 ">
+
+                                        <span
+                                            class="text-danger">*</span></label>
+                                    <input type="tel"
+                                        class="form-control custom-input">
+                                </div>
+                                <div class="col-md-6">
+                                    <label
+                                        class="form-label fs-6 ">Email
+                                        Address <span
+                                            class="text-danger">*</span></label>
+                                    <input type="email"
+                                        class="form-control custom-input">
+                                </div>
+                                <div class="col-md-6">
+                                    <label
+                                        class="form-label fs-6">Phone<span
+                                            class="text-danger">*</span></label>
+                                    <input type="tel"
+                                        class="form-control custom-input">
+                                </div>
+
+                                <!-- check box -->
+                                <div class="col-12 mt-4">
+                                    <div class="form-check">
+                                        <input class="form-check-input"
+                                            type="checkbox"
+                                            id="createAccount">
+                                        <label
+                                            class="form-check-label fs-6"
+                                            for="createAccount">Create an
+                                            account?</label>
+
+                                    </div>
+                                </div>
+                                <div class="col-12 mt-2">
+                                    <div class="form-check">
+                                        <input class="form-check-input"
+                                            type="checkbox"
+                                            id="createAccount">
+                                        <label
+                                            class="form-check-label fs-6"
+                                            for="createAccount">Ship To A
+                                            Different Address?</label>
+
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label fs-6">Order Notes
+                                        *</label>
+                                    <textarea
+                                        class="form-control custom-input h-auto"
+                                        rows="4"
+                                        placeholder="Write your notes here..."></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-5"  data-aos="fade-left">
+                        <div class="mb-5">
+                            <h2 class="h3 mb-4 fw-normal">Coupon Code</h2>
+
+                            <div
+                                class="p-4 border rounded-4 bg-white shadow-sm">
+                                <p class="text-muted fs-5">Enter your coupon
+                                    code if you have one.</p>
+
+                                <div class="d-flex gap-2">
+                                    <input type="text"
+                                        class="form-control custom-input"
+                                        placeholder="Coupon Code">
+                                    <button
+                                        class="btn rounded-pill px-4">Apply</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <h2 class="h3 mb-4 fw-normal">Your Order</h2>
+                        <div
+                            class="p-4 border rounded-4 bg-white shadow-sm">
+                            <table class="table table-borderless">
+                                <thead>
+                                    <tr class="border-bottom">
+                                        <th
+                                            class="pb-3 fw-bold fs-3">Product</th>
+
+                                        <th
+                                            class="pb-3 text-end fw-bold fs-3">Total</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="small border-bottom ">
+                                        <td class="py-3 text-muted fs-6">Top Up
+                                            T-Shirt
+                                            <span
+                                                class="fw-bold text-dark fs-6">x
+                                                1</span></td>
+
+                                        <td
+                                            class="py-3 text-end fw-bold fs-6">$250.00</td>
+                                    </tr>
+                                    <tr class="small border-bottom">
+                                        <td class="py-3 text-muted  fs-5">Polo
+                                            Shirt <span
+                                                class="fw-bold text-dark  fs-6">x
+                                                1</span></td>
+                                        <td
+                                            class="py-3 text-end fs-5">$100.00</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="pt-3   fs-5">Cart
+                                            Subtotal</td>
+                                        <td
+                                            class="pt-3 text-end fs-5  ">$350.00</td>
+                                    </tr>
+                                    <tr class="border-bottom">
+                                        <td class="pb-3 fs-5 ">Order Total</td>
+
+                                        <td
+                                            class="pb-3 text-end  text-dark fs-5">$350.00</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+
+                            <div class="mt-4">
+                                <div
+                                    class="p-3 border rounded-3 mb-2 bg-light small   fs-6">Direct
+                                    Bank Transfer</div>
+
+                                <div
+                                    class="p-3 border rounded-3 mb-2 small  text-muted  fs-6">Cheque
+                                    Payment</div>
+
+                                <div
+                                    class="p-3 border rounded-3 mb-4 small  text-muted fs-6">Paypal</div>
+                            </div>
+
+                            <a href="end.html"class="btn w-100 rounded-pill py-3  shadow-sm">Place
+                                Order</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <footer class="footer-section">
+            <div class="container relative">
+
+                <div class="row align-items-center mb-5 subscription-row">
+                    <div class="col-lg-7" data-aos="fade-right">
+                        <div class="subscription-form">
+                            <h3 class="d-flex align-items-center mb-4">
+                                <span class="me-2">
+                                    <img src="./images/envelope-outline.svg"
+                                        alt="Image" class="img-fluid">
+                                </span>
+                                <span>Subscribe to Newsletter</span>
+                            </h3>
+                            <form action="#" class="row g-2">
+                                <div class="col-md-5">
+                                    <input type="text" class="form-control"
+                                        placeholder="Enter your name">
+                                </div>
+                                <div class="col-md-5">
+                                    <input type="email" class="form-control"
+                                        placeholder="Enter your email">
+                                </div>
+                                <div class="col-md-2">
+                                    <button class="btn btn-primary w-100 last">
+                                        <span class="fa fa-paper-plane"></span>
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-5" data-aos="fade-left">
+                        <div class="footer-sofa-wrap">
+                            <img src="./images/sofa.png" alt="Sofa"
+                                class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row g-5 mb-5">
+                    <div class="col-lg-4">
+                        <div class="mb-4 footer-logo-wrap">
+                            <a href="#" class="footer-logo">Furni</a>
+                        </div>
+                        <p class="mb-4">
+                            Donec facilisis quam ut purus rutrum lobortis. Donec
+                            vitae odio quis nisl dapibus malesuada.
+                            Nullam ac aliquet velit. Aliquam vulputate velit
+                            imperdiet dolor tempor tristique.
+                        </p>
+                        <ul
+                            class="footer-icon list-unstyled custom-social d-flex mx-1">
+                            <li><a href="#"><span
+                                        class="fa fa-brands fa-facebook-f"></span></a></li>
+                            <li><a href="#"><span
+                                        class="fa fa-brands fa-twitter"></span></a></li>
+                            <li><a
+                                    href="https://www.instagram.com/mostafa_elsayed241?igsh=bWJxNnNuaHBjbHFj"><span
+                                        class="fa fa-brands fa-instagram"></span></a></li>
+                            <li><a
+                                    href="https://www.linkedin.com/in/mostafa-elsayed-b96178335?utm_source=share_via&utm_content=profile&utm_medium=member_android"><span
+                                        class="fa fa-brands fa-linkedin"></span></a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-8">
+                        <div class="row links-wrap">
+                            <div class="col-6 col-sm-6 col-md-3">
+                                <ul class="list-unstyled">
+                                    <li><a href="#">About us</a></li>
+                                    <li><a href="#">Services</a></li>
+                                    <li><a href="#">Blog</a></li>
+                                    <li><a href="#">Contact us</a></li>
+                                </ul>
+                            </div>
+                            <div class="col-6 col-sm-6 col-md-3">
+                                <ul class="list-unstyled">
+                                    <li><a href="#">Support</a></li>
+                                    <li><a href="#">Knowledge base</a></li>
+                                    <li><a href="#">Live chat</a></li>
+                                </ul>
+                            </div>
+                            <div class="col-6 col-sm-6 col-md-3">
+                                <ul class="list-unstyled">
+                                    <li><a href="#">Jobs</a></li>
+                                    <li><a href="#">Our team</a></li>
+                                    <li><a href="#">Leadership</a></li>
+                                    <li><a href="#">Privacy Policy</a></li>
+                                </ul>
+                            </div>
+                            <div class="col-6 col-sm-6 col-md-3">
+                                <ul class="list-unstyled">
+                                    <li><a href="#">Nordic Chair</a></li>
+                                    <li><a href="#">Kruzo Aero</a></li>
+                                    <li><a href="#">Ergonomic Chair</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border-top copyright">
+                    <div class="row pt-4">
+                        <div class="col-lg-6">
+                            <p class="mb-2 text-center text-lg-start">
+                                Copyright &copy; . All Rights Reserved. —
+                                Designed with love by
+                                <a href="#"><b>mostafa elsayed</b></a>
+                            </p>
+                        </div>
+                        <div class="col-lg-6 text-center text-lg-end">
+                            <ul class="list-unstyled d-inline-flex ms-auto">
+                                <li class="me-4"><a href="#">Terms &amp;
+                                        Conditions</a></li>
+                                <li><a href="#">Privacy Policy</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </footer>
+
+        <script src="../JS/bootstrap.bundle.min.js"></script>
+        <script src="../JS/main.js"></script>
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script>
+    AOS.init({
+      duration: 1000,
+      once: true,
+    });
+  </script>
+    </body>
+</html>
